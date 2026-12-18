@@ -1,6 +1,6 @@
 {
-  "version": "1.12.3.0",
-  "pokerogueCommit": "0b777a9e77d04336b36f0f2bde66665ff8514024",
-  "builtAt": "2026-12-12T22:16:31Z",
-  "assetsBase": "https://raw.githubusercontent.com/pagefaultgames/pokerogue-assets/2417b23e196eef1473ae862df4e2c5c33fc0c2dc/"
+  "version": "1.12.3.1",
+  "pokerogueCommit": "578ddfee89671d60cb1954e7b7004c77e3a3dcb9",
+  "builtAt": "2026-12-18T12:51:40Z",
+  "assetsBase": "https://raw.githubusercontent.com/pagefaultgames/pokerogue-assets/849ba48668371eef36029e9a84ab66b8abdc6ab0/"
 }
